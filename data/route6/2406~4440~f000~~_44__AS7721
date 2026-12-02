@@ -1,0 +1,7 @@
+route6:        2406:4440:f000::/44
+descr:         Qin Cloud Networks
+origin:        AS7721
+admin-c:       SA1304-AP
+tech-c:        SA1304-AP
+changed:       sunaihui@gmail.com 20261202
+source:        MDNIC
